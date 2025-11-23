@@ -1,0 +1,26 @@
+# AI Resume Screener / Job Matcher
+
+This project allows you to **upload resumes** (PDF/DOCX) and **paste a job description** to calculate a **match percentage** based on skills. It ranks resumes automatically and shows matched skills. You can also download the results as a CSV.
+
+## Features
+- Upload multiple resumes at once
+- Extracts skills from resumes
+- Compares with job description
+- Calculates match %
+- Ranks resumes automatically
+- Shows matched skills
+- Download results as CSV
+- Built with Python and Streamlit
+
+## Tech Stack
+- Python
+- Streamlit
+- NLP: NLTK
+- PDF/DOCX parsing: PyPDF2, python-docx
+- Data handling: Pandas
+
+## How to Run Locally
+1. Clone the repo
+```bash
+git clone <https://github.com/aishwaryasabnis4-design/AI_Resume_Screener.git>
+cd AI_Resume_Screener
